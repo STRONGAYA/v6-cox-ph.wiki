@@ -1,4 +1,4 @@
-> **Development version**: this documentation is `standard-coxph` at commit [`d489c02`](https://github.com/STRONGAYA/v6-cox-ph/commit/d489c025cd096d675d653ffe41c82b5481fa5e41) (2026-10-30) and can describe changes that are not released yet. The latest release is **[1.0.0](https://github.com/STRONGAYA/v6-cox-ph/tree/1.0.0)**.
+> **Development version**: this documentation is `standard-coxph` at commit [`3bba3f5`](https://github.com/STRONGAYA/v6-cox-ph/commit/3bba3f56a9b799d08599afb3dc27930b2ebf4645) (2026-10-30) and can describe changes that are not released yet. The latest release is **[1.0.0](https://github.com/STRONGAYA/v6-cox-ph/tree/1.0.0)**.
 
 # How to use
 
@@ -194,7 +194,7 @@ my_task = client.task.create(
     organizations=[1],
     name='Cox proportional hazards',
     description='Cox proportional hazards model',
-    image='ghcr.io/maastrichtu-cds/v6-coxph:latest',
+    image='ghcr.io/strongaya/v6-coxph:latest',
     input=input_,
     data_format='json'
 )
