@@ -1,4 +1,4 @@
-> **Development version**: this documentation is `standard-coxph` at commit [`3bba3f5`](https://github.com/STRONGAYA/v6-cox-ph/commit/3bba3f56a9b799d08599afb3dc27930b2ebf4645) (2026-10-30) and can describe changes that are not released yet. The latest release is **[1.0.0](https://github.com/STRONGAYA/v6-cox-ph/tree/1.0.0)**.
+> **Development version**: this documentation is `standard-coxph` at commit [`792aee7`](https://github.com/STRONGAYA/v6-cox-ph/commit/792aee77ea23eaab08d7160b79b6938008b6f26d) (2026-12-04) and can describe changes that are not released yet. The latest release is **[1.0.0](https://github.com/STRONGAYA/v6-cox-ph/tree/1.0.0)**.
 
 # Implementation
 
